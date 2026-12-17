@@ -44,7 +44,11 @@ Hardware · Video · AI experiments.
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nk-pwr&color=6366f1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="mailto:1993657030@qq.com">
+    <img src="https://img.shields.io/badge/Email-1993657030%40qq.com-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=nk-pwr&color=6366f1&style=flat-square&label=%E6%9D%A5%E8%BF%87%E8%BF%99%E9%87%8C" alt="来过这里" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,40:6366f1,70:38bdf8,100:0d1117&height=100&section=footer" width="100%" />
