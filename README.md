@@ -43,22 +43,6 @@ Hardware · Video · AI experiments.
 
 ---
 
-### `04 // 手边家伙`
-
-<div align="center">
-
-![LCEDA](https://img.shields.io/badge/LCEDA_Pro-1E293B?style=for-the-badge&logo=easyeda&logoColor=38BDF8)
-![FreeCAD](https://img.shields.io/badge/FreeCAD-1E293B?style=for-the-badge&logo=freecad&logoColor=60A5FA)
-![Arduino](https://img.shields.io/badge/PlatformIO_%2F_Arduino-1E293B?style=for-the-badge&logo=arduino&logoColor=38BDF8)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-1E293B?style=for-the-badge&logo=davinciresolve&logoColor=C084FC)
-![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=A78BFA)
-![Chromium](https://img.shields.io/badge/Chromium_MV3-1E293B?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)
-
-</div>
-
----
-
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=nk-pwr&color=6366f1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
