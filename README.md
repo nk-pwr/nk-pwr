@@ -12,10 +12,13 @@
 
 ### `01 // ABOUT_ME`
 
-- 🛠️ **硬件 DIY**：折腾定制剪辑键盘、OBS 控台、磁编码器 / 摇杆结构设计与嵌入式固件（立创 EDA / FreeCAD / PlatformIO）
-- 🎬 **影像后期**：纪录片剪辑、调色与解说创作（DaVinci Resolve / Adobe）
-- 🤖 **AI & 交互**：折腾各类 AI 工作流与轻量级浏览器扩展（如 [DoubaoUIsugar-skin](https://github.com/nk-pwr/DoubaoUIsugar-skin)）
-- 🎨 **偏好风格**：暗色极客风 · 极光青蓝到紫罗兰渐变 · 像素矩阵动效
+<div align="center">
+
+From China. Speaks **中文 / 日本語**.  
+Hardware · Video · AI experiments.  
+*気になるものを、かたっぱしから。*
+
+</div>
 
 ---
 
