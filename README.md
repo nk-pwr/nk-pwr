@@ -10,7 +10,7 @@
 
 ---
 
-### `01 // ABOUT_ME`
+### `01 // 我是谁`
 
 <div align="center">
 
@@ -22,7 +22,7 @@ Hardware · Video · AI experiments.
 
 ---
 
-### `02 // CONTRIBUTION_SNAKE`
+### `02 // 吃掉小绿点`
 
 <div align="center">
   <picture>
@@ -34,7 +34,7 @@ Hardware · Video · AI experiments.
 
 ---
 
-### `03 // SYSTEM_STATS`
+### `03 // 战绩面板`
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nk-pwr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=c084fc&text_color=e2e8f0" alt="nk-pwr GitHub Stats" height="165" />
@@ -43,7 +43,7 @@ Hardware · Video · AI experiments.
 
 ---
 
-### `04 // TOOLKIT`
+### `04 // 手边家伙`
 
 <div align="center">
 
